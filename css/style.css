@@ -20,7 +20,7 @@ header div a {
     justify-content:space-evenly;
     display:flex;
     align-items: center;
-    border: 2px solid white;
+    border: 2px solid black;
     border-radius: 40px;
     padding: 15px;
     margin: auto;
